@@ -7,7 +7,7 @@
 
 ---
 
-> *"Prompt injection; SQL Injection'ın dil modelleri için versiyonudur — ama çok daha kaypak, çok daha geniş."*
+> *"Prompt injection; SQL Injection'ın dil modelleri için versiyonudur — ama çok daha geniş."*
 
 ---
 
