@@ -1,3 +1,25 @@
+<p align="center">
+  <a href="https://altaysec.com.tr">
+    <img src="https://altaysec.com.tr/logo.jpg" alt="AltaySec — Türkiye'nin İlk Yapay Zeka Güvenliği Şirketi" width="120">
+  </a>
+</p>
+
+<p align="center">
+  <strong><a href="https://altaysec.com.tr">AltaySec</a></strong> — Türkiye'nin İlk Yapay Zeka Güvenliği Şirketi<br>
+  <sub>Kurucu &amp; Yazar: <a href="https://altaysec.com.tr/hakkimizda.html">Fevzi Ege Yurtsevenler</a> · Yapay Zeka Güvenliği Araştırmacısı</sub>
+</p>
+
+<p align="center">
+  <a href="https://altaysec.com.tr"><img src="https://img.shields.io/badge/web-altaysec.com.tr-8b5cf6"></a>
+  <a href="https://altaysec.com.tr/arastirmalar/prompt-injection-nedir.html"><img src="https://img.shields.io/badge/web%20sürümü-altaysec.com.tr-blue"></a>
+  <a href="https://duel.altaysec.com.tr"><img src="https://img.shields.io/badge/AltayDuel-Türkçe%20PI%20arenası-22c55e"></a>
+  <a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/"><img src="https://img.shields.io/badge/OWASP-LLM01%20Prompt%20Injection-d62828"></a>
+</p>
+
+> 🎯 **Bu repo, OWASP LLM Top 10'un 1. maddesini Türkçe ele alır.** Türkçe saldırı kalıpları için saha verisi: [Türkçe Prompt Injection: 297 Düellodan 5 Saldırı Kalıbı](https://altaysec.com.tr/arastirmalar/turkce-prompt-injection-5-saldiri-kalibi.html). Pratik için: [Bekçi laboratuvarı](https://altaysec.com.tr/arastirmalar/bekci-llm-prompt-injection-lab.html). Canlı arena: [AltayDuel](https://duel.altaysec.com.tr).
+
+---
+
 # Prompt Injection Nedir? LLM'lerin En Kritik Zafiyeti
 
 **Yazar:** Fevzi Ege Yurtsevenler — Yapay Zeka Güvenliği Araştırmacısı, AltaySec  Kurucusu  
@@ -237,5 +259,39 @@ Serinin bir sonraki yazısında **OWASP LLM Top 10 2025**'i Türkçe olarak ele 
 
 ---
 
-*AltaySec AI Hub — Türkiye'nin LLM Güvenlik Ekosistemi*  
+*AltaySec — Türkiye'nin LLM Güvenlik Ekosistemi*  
 *Bu içerik Creative Commons lisansı altında paylaşılmaktadır. Kaynak göstererek kullanabilirsiniz.*
+
+---
+
+## 🌐 Prompt Injection için Daha İleri: AltaySec Ekosistemi
+
+Bu giriş yazısının ötesinde, prompt injection üzerine derin saha araştırmaları ve pratik laboratuvarlar [AltaySec](https://altaysec.com.tr) çatısı altında geliştirilmektedir. AltaySec, Türkiye'nin yapay zeka güvenliği odaklı **ilk** şirketidir; LLM güvenlik danışmanlığı, AI pentest ve kurumsal eğitim sunar.
+
+### 🎯 Prompt Injection için ilgili AltaySec kaynakları
+
+- ⚔️ **[AltayDuel](https://duel.altaysec.com.tr)** — Agent-vs-agent prompt injection arenası ve Türkçe veri seti üretim hattı (canlı)
+- 🛡️ **[Bekçi](https://altaysec.com.tr/arastirmalar/bekci-llm-prompt-injection-lab.html)** — Türkçe LLM prompt injection eğitim laboratuvarı
+- 📊 **[Türkçe Prompt Injection: 297 Düellodan 5 Saldırı Kalıbı](https://altaysec.com.tr/arastirmalar/turkce-prompt-injection-5-saldiri-kalibi.html)** — Saha verisi
+- 🎓 **[LLM Security Akademi](https://ai.altaysec.com.tr)** — 5 öğrenme yolu, 14 modül, 35 lab (Prompt Security 1 modül başlığı)
+
+### 🔗 AltaySec Kardeş Projeler
+
+- **[OWASP-LLM-TOP-10-TURKCE](https://github.com/fevziegeyurtsevenler/OWASP-LLM-TOP-10-TURKCE)** — LLM01'den LLM10'a Türkçe rehber
+- **[LLM-Security-Nedir](https://github.com/fevziegeyurtsevenler/LLM-Security-Nedir)** — Yapay zeka güvenliğinin temelleri
+- **[RAG-Security-Nedir](https://github.com/fevziegeyurtsevenler/RAG-Security-Nedir)** — Vektör DB ve dolaylı injection
+- **[LLM-Security-Turkiye](https://github.com/fevziegeyurtsevenler/LLM-Security-Turkiye)** — Tüm serinin ana index'i
+
+### 🛡️ Hizmetler ve Kurumsal Çözümler
+
+- 🌐 [altaysec.com.tr](https://altaysec.com.tr) · Ana site
+- 🎯 [AI Pentest & Red Teaming](https://altaysec.com.tr/pentest.html) · Prompt injection dahil
+- 🎓 [LLM Security Bootcamp](https://altaysec.com.tr/bootcamp.html) · Kurumsal eğitim
+- 💼 [LinkedIn](https://www.linkedin.com/company/altaysec/) · info@altaysec.com.tr
+
+---
+
+<p align="center">
+  <sub>© 2026 <strong>AltaySec</strong> · Türkiye'nin İlk Yapay Zeka Güvenliği Şirketi<br>
+  Kurucu: <strong>Fevzi Ege Yurtsevenler</strong> · LLM Security Araştırmacısı · Ankara, Türkiye</sub>
+</p>
