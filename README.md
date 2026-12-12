@@ -288,7 +288,6 @@ Bu giriş yazısının ötesinde, prompt injection üzerine derin saha araştır
 
 - 🌐 [altaysec.com.tr](https://altaysec.com.tr) · Ana site
 - 🎯 [AI Pentest & Red Teaming](https://altaysec.com.tr/pentest.html) · Prompt injection dahil
-- 🎓 [LLM Security Bootcamp](https://altaysec.com.tr/bootcamp.html) · Kurumsal eğitim
 - 💼 [LinkedIn](https://www.linkedin.com/company/altaysec/) · info@altaysec.com.tr
 
 ---
